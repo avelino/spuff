@@ -43,12 +43,12 @@ pub async fn execute(config: &AppConfig, detailed: bool) -> Result<()> {
                 "  {} {} {}",
                 style("●").green().bold(),
                 style(&instance.name).white().bold(),
-                style(format!("({})", &instance.ip)).dim()
+                style(format!("({})", instance.ip)).dim()
             );
             println!();
-            println!("  {}      {}", style("Provider").dim(), &instance.provider);
-            println!("  {}        {}", style("Region").dim(), &instance.region);
-            println!("  {}          {}", style("Size").dim(), &instance.size);
+            println!("  {}      {}", style("Provider").dim(), instance.provider);
+            println!("  {}        {}", style("Region").dim(), instance.region);
+            println!("  {}          {}", style("Size").dim(), instance.size);
             println!(
                 "  {}       {}",
                 style("Uptime").dim(),

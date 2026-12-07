@@ -258,7 +258,7 @@ async fn handle_provision_result(
                 "  {} {} {}",
                 style("✓").green().bold(),
                 style(&name).white().bold(),
-                style(format!("({})", &ip_or_id)).dim()
+                style(format!("({})", ip_or_id)).dim()
             );
             println!();
 
