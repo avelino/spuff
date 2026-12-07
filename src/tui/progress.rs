@@ -391,10 +391,8 @@ async fn run_text_progress(
                         println!("  {} {}", style("✓").green(), style(&steps[idx]).dim());
                     }
                 }
-                StepState::Failed => {
-                    if idx < steps.len() {
-                        println!("  {} {}", style("✕").red(), style(&steps[idx]).red());
-                    }
+                StepState::Failed if idx < steps.len() => {
+                    println!("  {} {}", style("✕").red(), style(&steps[idx]).red());
                 }
                 _ => {}
             },

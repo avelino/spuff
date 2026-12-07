@@ -170,7 +170,7 @@ pub async fn tunnel(config: &AppConfig, specific_port: Option<u16>, stop: bool) 
         "  {} Creating tunnels to {} {}",
         style("→").bold(),
         style(&instance.name).white().bold(),
-        style(format!("({})", &instance.ip)).dim()
+        style(format!("({})", instance.ip)).dim()
     );
     println!();
 

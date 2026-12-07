@@ -97,10 +97,7 @@ pub fn render_instance_card(frame: &mut Frame, area: Rect, info: &InstanceInfo) 
             Span::raw(" "),
             Span::styled(&info.name, Style::default().fg(colors::TEXT).bold()),
             Span::raw(" "),
-            Span::styled(
-                format!("({})", &info.ip),
-                Style::default().fg(colors::MUTED),
-            ),
+            Span::styled(format!("({})", info.ip), Style::default().fg(colors::MUTED)),
         ]),
         Line::raw(""),
         Line::from(vec![
